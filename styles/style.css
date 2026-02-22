@@ -1701,6 +1701,21 @@ ul {
   }
 }
 @media screen and (max-width: 1400px) {
+   .offcanvas {
+    flex-direction: column !important;
+  }
+    .navbar-nav,
+  .navbtn,
+  .nav-item {
+    margin: 0 !important;
+    text-align: center !important;
+  }
+  .navbar-nav {
+    border: none;
+  }
+  .nav-link {
+    margin: 6px 0 !important;
+  }
   /* browse-section */
   .browse-top-left {
     width: 648px;
@@ -1728,21 +1743,8 @@ ul {
 }
 @media screen and (max-width: 1200px) {
   /* Header-Section */
-  .offcanvas {
-    flex-direction: column !important;
-  }
-  .navbar-nav,
-  .navbtn,
-  .nav-item {
-    margin: 0 !important;
-    text-align: center !important;
-  }
-  .navbar-nav {
-    border: none;
-  }
-  .nav-link {
-    margin: 6px 0 !important;
-  }
+ 
+
   /* modal */
   .modal-dialog {
     margin: 35px auto !important;
